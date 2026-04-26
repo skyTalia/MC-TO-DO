@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MC TO-DO</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div>
+        <p class="label">Minecraft Progress Tracker</p>
+        <h1>MC TO-DO</h1>
+      </div>
+
+      <button id="resetBtn" class="reset-btn">Reset</button>
+    </header>
+
+    <section class="progress-card">
+      <div class="progress-info">
+        <span>Overall Progress</span>
+        <strong id="progressText">0%</strong>
+      </div>
+
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+    </section>
+
+    <section id="todoList" class="todo-list"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
